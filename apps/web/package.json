@@ -46,7 +46,7 @@
     "@storybook/addon-interactions": "^7.6.10",
     "@storybook/addon-links": "^10.0.0",
     "@storybook/react": "^7.6.10",
-    "@storybook/react-vite": "^7.6.10",
+    "@storybook/react-vite": "^10.0.2",
     "@storybook/testing-library": "^0.2.2",
     "@t3-oss/env-core": "^0.13.8",
     "@testing-library/jest-dom": "^6.4.2",
